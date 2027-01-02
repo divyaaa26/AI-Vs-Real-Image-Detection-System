@@ -1,4 +1,4 @@
-# AI-Vs-Real-Image-Detection-System# AI vs Real Image Detection System
+# AI-Vs-Real-Image-Detection-System# 
 
 A web app that checks whether an uploaded image is real or AI-generated. It uses a ResNet18 model pre-trained on ImageNet and fine-tuned for this task.
 
